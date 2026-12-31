@@ -1,0 +1,21 @@
+method,query_id,type,query,top3,relevant,ms,P@1,Recall@3,MRR,nDCG@5
+TF-IDF,Q01,concept,What is a program currently running called?,D01,D01,0.0,1,1.0,1.0,1.0
+TF-IDF,Q02,concept,Which protocol guarantees reliable ordered delivery?,D03 D04,D03,0.0,1,1.0,1.0,1.0
+TF-IDF,Q03,semantic,Explain a transport method with no delivery guarantee and low overhead.,D04 D03,D04,0.0,1,1.0,1.0,1.0
+TF-IDF,Q04,concept,How does a table connect rows to a record in another table?,D05 D06 D04,D06,0.0,0,1.0,0.5,0.6309297535714575
+TF-IDF,Q05,semantic,Why does a model perform well on training examples but poorly on new data?,D07 D08 D04,D07,0.0,1,1.0,1.0,1.0
+TF-IDF,Q06,concept,What technique gives weights to important words in documents?,D09 D10,D09,0.0,1,1.0,1.0,1.0
+TF-IDF,Q07,concept,Which ranking method adjusts term frequency for document length?,D10 D09 D11,D10,0.0,1,1.0,1.0,1.0
+TF-IDF,Q08,semantic,How can text meaning be compared using dense vectors?,D11 D03 D10,D11,0.0,1,1.0,1.0,1.0
+TF-IDF,Q09,semantic,What is the purpose of checking functions separately?,D12,D12,0.0,1,1.0,1.0,1.0
+TF-IDF,Q10,concept,What separates data for fitting and measuring generalization?,D08 D07,D08,0.0,1,1.0,1.0,1.0
+BM25,Q01,concept,What is a program currently running called?,D01,D01,0.0,1,1.0,1.0,1.0
+BM25,Q02,concept,Which protocol guarantees reliable ordered delivery?,D03 D04,D03,0.0,1,1.0,1.0,1.0
+BM25,Q03,semantic,Explain a transport method with no delivery guarantee and low overhead.,D04 D03,D04,0.0,1,1.0,1.0,1.0
+BM25,Q04,concept,How does a table connect rows to a record in another table?,D05 D06 D04,D06,0.0,0,1.0,0.5,0.6309297535714575
+BM25,Q05,semantic,Why does a model perform well on training examples but poorly on new data?,D07 D08 D04,D07,0.0,1,1.0,1.0,1.0
+BM25,Q06,concept,What technique gives weights to important words in documents?,D09 D10,D09,0.0,1,1.0,1.0,1.0
+BM25,Q07,concept,Which ranking method adjusts term frequency for document length?,D10 D09 D11,D10,0.0,1,1.0,1.0,1.0
+BM25,Q08,semantic,How can text meaning be compared using dense vectors?,D11 D03 D10,D11,0.0,1,1.0,1.0,1.0
+BM25,Q09,semantic,What is the purpose of checking functions separately?,D12,D12,0.0,1,1.0,1.0,1.0
+BM25,Q10,concept,What separates data for fitting and measuring generalization?,D08 D07,D08,0.0,1,1.0,1.0,1.0

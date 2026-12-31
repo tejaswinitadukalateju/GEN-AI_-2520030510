@@ -1,0 +1,11 @@
+query_id,query,type,relevant
+Q01,What is a program currently running called?,concept,D01
+Q02,Which protocol guarantees reliable ordered delivery?,concept,D03
+Q03,Explain a transport method with no delivery guarantee and low overhead.,semantic,D04
+Q04,How does a table connect rows to a record in another table?,concept,D06
+Q05,Why does a model perform well on training examples but poorly on new data?,semantic,D07
+Q06,What technique gives weights to important words in documents?,concept,D09
+Q07,Which ranking method adjusts term frequency for document length?,concept,D10
+Q08,How can text meaning be compared using dense vectors?,semantic,D11
+Q09,What is the purpose of checking functions separately?,semantic,D12
+Q10,What separates data for fitting and measuring generalization?,concept,D08

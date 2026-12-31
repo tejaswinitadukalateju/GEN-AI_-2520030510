@@ -1,0 +1,5 @@
+method,type,P@1,Recall@3,MRR,nDCG@5,ms
+TF-IDF,concept,0.833,1.0,0.917,0.938,0.0
+TF-IDF,semantic,1.0,1.0,1.0,1.0,0.0
+BM25,concept,0.833,1.0,0.917,0.938,0.0
+BM25,semantic,1.0,1.0,1.0,1.0,0.0
