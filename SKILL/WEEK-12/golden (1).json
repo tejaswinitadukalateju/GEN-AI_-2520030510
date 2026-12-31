@@ -1,0 +1,17 @@
+﻿[
+  {
+    "id": "Q1",
+    "prompt": "Explain artificial intelligence in simple words.",
+    "expected_keywords": ["computer", "learning", "data"]
+  },
+  {
+    "id": "Q2",
+    "prompt": "What is machine learning?",
+    "expected_keywords": ["data", "model", "learn"]
+  },
+  {
+    "id": "Q3",
+    "prompt": "Explain the importance of Python in AI.",
+    "expected_keywords": ["python", "AI", "programming"]
+  }
+]

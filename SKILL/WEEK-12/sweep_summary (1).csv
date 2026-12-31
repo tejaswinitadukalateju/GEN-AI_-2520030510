@@ -1,0 +1,4 @@
+﻿setting_id,temperature,top_k,top_p,runs,average_keyword_hit_rate,average_latency_ms,average_tokens_per_second
+A,0.2,20,0.8,6,0.7778,7223.5,23.27
+B,0.7,40,0.9,6,0.8333,7523.06,20.6
+C,1.0,60,0.95,6,0.8333,7430.53,20.86
